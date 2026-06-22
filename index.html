@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DEEP — бесплатный анонимный опрос вовлечённости: 8 метрик, 24 вопроса, около 6 минут. Без регистрации, данные только в браузере.">
+  <meta name="theme-color" content="#1e4d7b">
+  <meta property="og:title" content="DEEP — насколько вы вовлечены в работу?">
+  <meta property="og:description" content="Оцените вовлечённость по 8 метрикам за 6 минут. Анонимно, без отправки на сервер.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <title>DEEP — оценка вовлечённости за 6 минут</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="home" class="page-home">
+  <a href="#main-content" class="skip-link">К содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-logo">DEEP</a>
+      <nav aria-label="Основное меню">
+        <ul class="site-nav">
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="about.html">Методика</a></li>
+          <li><a href="ethics.html">Приватность</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="home">
+    <div class="home-wrap">
+      <div id="home-status" class="home-status" hidden aria-live="polite"></div>
+
+      <section class="home-hero">
+        <div class="home-hero__main">
+          <p class="home-eyebrow home-badge">~6 минут · анонимно · только в браузере</p>
+          <h1 class="home-title">Узнайте, насколько вы&nbsp;<span class="home-title__accent">включены</span> в&nbsp;работу</h1>
+          <p class="home-lead">
+            DEEP измеряет вовлечённость не через «нравится / не нравится», а через восемь поведенческих
+            сигналов: концентрация, общение, инициатива, связи в команде и риск выгорания.
+            Пройдите короткий опрос и получите наглядный профиль с рекомендациями.
+          </p>
+          <div class="home-cta">
+            <a href="survey.html" class="btn btn--primary btn--lg" id="home-cta-primary">Начать опрос</a>
+            <a href="about.html" class="btn btn--secondary btn--lg">Как это работает</a>
+          </div>
+          <p class="home-trust">Ответы не уходят на сервер. Можно прерваться и вернуться позже.</p>
+        </div>
+
+        <aside class="home-preview" aria-label="Пример результата">
+          <div class="home-preview__card">
+            <header class="home-preview__head">
+              <span class="home-preview__tag">ваш профиль</span>
+              <span class="home-preview__ce">CE <strong>62</strong></span>
+            </header>
+            <div class="home-preview__radar">
+              <svg viewBox="0 0 200 200" class="home-preview__svg" role="img" aria-label="Пример радарной диаграммы восьми метрик">
+                <polygon points="100,35 155,65 165,120 130,165 70,165 35,120 45,65" fill="rgba(30,77,123,0.16)" stroke="rgba(30,77,123,0.5)" stroke-width="1.5"/>
+                <g class="home-preview__grid" stroke="#dce4ed" stroke-width="1" fill="none">
+                  <polygon points="100,50 140,72 147,110 125,140 75,140 53,110 60,72"/>
+                  <polygon points="100,65 125,80 130,105 115,125 85,125 70,105 75,80"/>
+                  <line x1="100" y1="100" x2="100" y2="35"/><line x1="100" y1="100" x2="155" y2="65"/>
+                  <line x1="100" y1="100" x2="165" y2="120"/><line x1="100" y1="100" x2="130" y2="165"/>
+                  <line x1="100" y1="100" x2="70" y2="165"/><line x1="100" y1="100" x2="35" y2="120"/>
+                  <line x1="100" y1="100" x2="45" y2="65"/>
+                </g>
+              </svg>
+              <ul class="home-preview__labels">
+                <li>DFI</li><li>CCR</li><li>CSI</li><li>PRS</li>
+                <li>VOI</li><li>LVR</li><li>NCI</li><li>ARP</li>
+              </ul>
+            </div>
+            <p class="home-preview__note">Радар, зоны риска и персональные рекомендации</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="home-split">
+        <div class="home-panel">
+          <h2 class="home-h2">Что вы получите</h2>
+          <p>
+            Индекс <strong>CE</strong> и профиль по восьми метрикам — с цветовыми зонами
+            и текстовым разбором: что держится, что просело и на что обратить внимание.
+            Это опросная версия методики DEEP: вы отвечаете честно сами, без корпоративной аналитики.
+          </p>
+        </div>
+        <div class="home-panel home-panel--accent">
+          <h2 class="home-h2">Кому подойдёт</h2>
+          <ul class="home-list">
+            <li>сотруднику — сверить ощущения с структурированной картиной;</li>
+            <li>руководителю небольшой команды — быстрый пилот без HR-системы;</li>
+            <li>HR-специалисту — обсудить вовлечённость на языке метрик.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="home-metrics">
+        <div class="home-metrics__intro">
+          <h2 class="home-h2">Восемь метрик</h2>
+          <p class="home-metrics__sub">На каждую — три вопроса: факт, ощущение и динамика за последние месяцы.</p>
+        </div>
+        <ul class="home-metric-grid">
+          <li><span class="home-metric__code">DFI</span> глубокая концентрация</li>
+          <li><span class="home-metric__code">CCR</span> отвлечения и переключения</li>
+          <li><span class="home-metric__code">CSI</span> тон в коммуникации</li>
+          <li><span class="home-metric__code">PRS</span> признание коллег</li>
+          <li><span class="home-metric__code">VOI</span> инициатива сверх KPI</li>
+          <li><span class="home-metric__code">LVR</span> скорость обучения</li>
+          <li><span class="home-metric__code">NCI</span> связность в компании</li>
+          <li><span class="home-metric__code">ARP</span> риск ухода</li>
+        </ul>
+      </section>
+
+      <section class="home-flow">
+        <h2 class="home-h2">Как пройти</h2>
+        <ol class="home-steps">
+          <li>
+            <span class="home-steps__n">1</span>
+            <div>
+              <strong>Согласие</strong> — один чекбокс, без регистрации.
+            </div>
+          </li>
+          <li>
+            <span class="home-steps__n">2</span>
+            <div>
+              <strong>Контекст</strong> — отрасль и формат работы, по желанию.
+            </div>
+          </li>
+          <li>
+            <span class="home-steps__n">3</span>
+            <div>
+              <strong>24 вопроса</strong> — по одному на экран, четыре блока.
+            </div>
+          </li>
+          <li>
+            <span class="home-steps__n">4</span>
+            <div>
+              <strong>Результат</strong> — профиль, PDF и рекомендации.
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <footer class="home-bottom">
+        <aside class="home-disclaimer">
+          <p>
+            Результат носит информационный характер и не является медицинским или кадровым заключением.
+            <a href="ethics.html">Как мы обращаемся с данными</a>.
+          </p>
+        </aside>
+        <a href="survey.html" class="btn btn--primary btn--lg home-bottom__cta">Пройти опрос — ~6 минут</a>
+      </footer>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <div class="site-footer__logo">DEEP</div>
+        <p class="site-footer__tagline">Digital Engagement &amp; Employee Pulse — оценка вовлечённости по восьми метрикам. Все данные остаются на вашем устройстве.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Подвал">
+        <a href="about.html">Методика</a>
+        <a href="ethics.html">Приватность</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="survey.html">Опрос</a>
+      </nav>
+    </div>
+    <p class="site-footer__copy">© 2026 DEEP</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

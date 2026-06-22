@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ваш профиль вовлечённости DEEP — радар, метрики и рекомендации.">
+  <meta name="theme-color" content="#1e4d7b">
+  <meta name="robots" content="noindex">
+  <title>Результаты — DEEP</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="results" class="page-results">
+  <a href="#main-content" class="skip-link">К содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-logo">DEEP</a>
+      <nav aria-label="Основное меню">
+        <ul class="site-nav">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Методика</a></li>
+          <li><a href="ethics.html">Приватность</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page">
+    <div class="page-wrap page-wrap--wide" id="results-root">
+      <div class="results-empty card" id="empty-state" hidden>
+        <div class="results-empty__icon" aria-hidden="true">◎</div>
+        <p class="page-eyebrow home-badge results-badge">Профиль не найден</p>
+        <h1 class="page-title">Сначала пройдите опрос</h1>
+        <p class="page-lead results-empty__lead">
+          Здесь появятся радар, восемь метрик и персональные рекомендации после 24 вопросов (~6 минут).
+        </p>
+        <a href="survey.html" class="btn btn--primary btn--lg">Начать опрос</a>
+      </div>
+
+      <div id="results-content" hidden>
+        <div class="results-export" id="results-export">
+          <header class="results-header">
+            <p class="page-eyebrow home-badge results-badge">Ваш профиль</p>
+            <h1 class="page-title">Профиль вовлечённости DEEP</h1>
+            <p class="page-lead" id="results-date"></p>
+          </header>
+
+          <section class="results-ce card" id="ce-hero"></section>
+
+          <div class="results-zone-legend" id="zone-legend" aria-label="Распределение метрик по зонам"></div>
+
+          <section class="card results-chart-section">
+            <div class="results-section-head">
+              <h2 class="page-h2">Восемь метрик</h2>
+              <p class="results-section-head__sub">Радар и детализация по каждому показателю</p>
+            </div>
+            <div class="chart-wrap results-chart-wrap">
+              <canvas id="radar-chart" aria-label="Радарная диаграмма метрик DEEP"></canvas>
+            </div>
+            <p class="results-chart-note">CSI на графике показан в шкале 0–100 (исходная тональность −100…+100)</p>
+            <div class="metrics-grid" id="metrics-grid"></div>
+            <table class="metrics-table" id="metrics-table">
+              <thead>
+                <tr>
+                  <th>Метрика</th>
+                  <th>Значение</th>
+                  <th>Зона</th>
+                  <th>Описание</th>
+                </tr>
+              </thead>
+              <tbody id="metrics-tbody"></tbody>
+            </table>
+          </section>
+
+          <section class="card insights-block results-pdf-break" id="insights-block"></section>
+
+          <aside class="page-callout results-disclaimer">
+            <p>
+              <strong>Напоминание:</strong> результат основан на самооценке и носит информационный характер.
+              Для командной аналитики точнее полная версия DEEP — <a href="about.html">подробнее о методике</a>.
+            </p>
+          </aside>
+        </div>
+
+        <footer class="results-toolbar" id="results-toolbar">
+          <p class="results-toolbar__hint">Сохраните отчёт в PDF или пройдите опрос повторно</p>
+          <div class="results-toolbar__actions">
+            <a href="survey.html" class="btn btn--secondary" id="btn-retake">Пройти заново</a>
+            <button type="button" class="btn btn--primary btn--lg" id="btn-pdf">
+              <span class="btn__icon" aria-hidden="true">↓</span>
+              Скачать PDF
+            </button>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <div class="site-footer__logo">DEEP</div>
+        <p class="site-footer__tagline">Результат хранится только в этом браузере.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Подвал">
+        <a href="about.html">Методика</a>
+        <a href="ethics.html">Приватность</a>
+        <a href="index.html">На главную</a>
+      </nav>
+    </div>
+    <p class="site-footer__copy">© 2026 DEEP</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.2/html2pdf.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="js/config.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/insights.js"></script>
+  <script src="js/chart-radar.js"></script>
+  <script src="js/results-pdf.js"></script>
+  <script src="js/results.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Опрос DEEP — 24 вопроса, около 6 минут. Прогресс сохраняется в браузере.">
+  <meta name="theme-color" content="#1e4d7b">
+  <meta name="robots" content="noindex">
+  <title>Опрос — DEEP</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="survey" class="page-survey">
+  <a href="#main-content" class="skip-link">К содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-logo">DEEP</a>
+      <nav aria-label="Основное меню">
+        <ul class="site-nav">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Методика</a></li>
+          <li><a href="ethics.html">Приватность</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="survey-shell">
+      <div class="survey-top">
+        <a href="index.html" class="survey-top__back" id="survey-save-exit">Сохранить и выйти</a>
+        <span class="survey-top__hint" id="survey-top-hint" hidden></span>
+      </div>
+
+      <div class="survey-resume" id="survey-resume" hidden>
+        <p id="survey-resume-text"></p>
+        <button type="button" class="btn btn--secondary btn--sm" id="survey-resume-go">К неотвеченным</button>
+      </div>
+
+      <div class="phase-stepper" id="phase-stepper" aria-label="Этапы опроса"></div>
+
+      <div class="block-progress" id="block-progress" hidden>
+        <span id="block-progress-text"></span>
+        <div class="block-progress__dots" id="block-progress-dots"></div>
+      </div>
+
+      <div class="progress-wrap" id="progress-wrap">
+        <div class="progress-label">
+          <span id="progress-text" aria-live="polite">Шаг 1</span>
+          <span id="progress-percent">0%</span>
+        </div>
+        <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar__fill" id="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="card survey-card" id="survey-card">
+        <div id="survey-content" class="survey-card-inner"></div>
+        <p class="form-error" id="form-error" hidden></p>
+        <div class="btn-group" id="survey-actions">
+          <button type="button" class="btn btn--ghost" id="btn-skip" hidden>Пропустить контекст</button>
+          <button type="button" class="btn btn--secondary" id="btn-back" hidden>Назад</button>
+          <button type="button" class="btn btn--primary" id="btn-next">Далее</button>
+        </div>
+      </div>
+
+      <div class="survey-processing" id="survey-processing" hidden>
+        <p class="survey-processing__title">Считаем ваш профиль</p>
+        <p class="survey-processing__text">Агрегируем 8 метрик и готовим рекомендации…</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <div class="site-footer__logo">DEEP</div>
+        <p class="site-footer__tagline">Прогресс сохраняется в браузере. Можно закрыть вкладку и вернуться позже.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Подвал">
+        <a href="ethics.html">Приватность</a>
+        <a href="index.html">На главную</a>
+      </nav>
+    </div>
+    <p class="site-footer__copy">© 2026 DEEP</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/survey.js"></script>
+</body>
+</html>
